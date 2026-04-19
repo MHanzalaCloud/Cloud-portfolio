@@ -1,0 +1,14 @@
+==============================
+ System Report
+==============================
+User: muhammad_hanzala
+Date: Sun Apr 19 08:54:45 PKT 2026
+Location: /home/muhammad_hanzala
+Disk Space:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  3.2G  953G   1% /
+Memory:
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       472Mi       3.2Gi       3.8Mi       215Mi       3.3Gi
+Swap:          1.0Gi          0B       1.0Gi
+==============================
